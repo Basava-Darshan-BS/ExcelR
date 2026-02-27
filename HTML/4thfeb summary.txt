@@ -1,0 +1,1 @@
+About the Web server basics covering the web and client architecture such as two-tier client/server architecture and how message flows in this architecture, Three-tier client/server architecture and its message flow along with this i gained knowledge on client-side scripting concepts and generic view of scripting languages such as HTML, CSS and JavaScript.

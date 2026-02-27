@@ -1,0 +1,100 @@
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding-bottom: 5px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+.header h1{
+    margin-top: 0;
+}
+
+.navbar{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+.navbar a{
+    font-size: large;
+    color: white;
+    text-decoration: none;
+    margin-right: 35px;
+}
+
+.news{
+    display: flex;
+    flex: 2;
+    margin-top: 25px;
+}
+#side{
+    background-color: beige;
+    padding-left: 5px;
+    padding-right: 5px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+#main{
+    width: 70%;
+    background-color: white;
+    margin-right: 10px;
+}
+.image{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 250px;
+    width: 250px; 
+}
+.tb{
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+table, th, tr,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+#foot{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.remark{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: beige;
+    width: fit-content;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.btn:hover{
+    background-color: green;
+    cursor: pointer;
+}
